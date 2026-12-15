@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 330" width="1280" height="330" role="img" aria-labelledby="t d">
+<title id="t">Presets de estilo de Starbots Motion Studio</title>
+<desc id="d">Cinco tarjetas, una por preset: Starbots, Lanzamiento de producto, Tipografía cinética, Infografía de datos, Papel recortado. Cada una muestra su paleta de colores, sus fuentes y su tono.</desc>
+<rect width="1280" height="330" rx="24" fill="#050307"/>
+<text x="30.0" y="46" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="3" fill="#B9B3C6">PRESETS DE ESTILO · python presets/aplicar.py &lt;id&gt;</text>
+<g><rect x="30.0" y="70" width="232" height="230" rx="18" fill="#050307" stroke="#2A1A4A" stroke-width="2"/>
+<rect x="46.0" y="86" width="200" height="70" rx="12" fill="#140B24"/>
+<text x="60.0" y="130" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Aa</text>
+<rect x="116.0" y="114" width="102" height="10" rx="5" fill="#A252FA"/>
+<rect x="116.0" y="130" width="61" height="8" rx="4" fill="#B9B3C6" fill-opacity=".7"/>
+<rect x="46.0" y="170" width="28.3" height="28" rx="6" fill="#050307" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="80.3" y="170" width="28.3" height="28" rx="6" fill="#140B24" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="114.7" y="170" width="28.3" height="28" rx="6" fill="#FFFFFF" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="149.0" y="170" width="28.3" height="28" rx="6" fill="#B9B3C6" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="183.3" y="170" width="28.3" height="28" rx="6" fill="#A252FA" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="217.7" y="170" width="28.3" height="28" rx="6" fill="#DBACFA" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="46.0" y="228" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Starbots</text>
+<text x="46.0" y="252" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#B9B3C6">Sora + Geist</text>
+<text x="46.0" y="274" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#A252FA">starbots</text></g>
+<g><rect x="277.0" y="70" width="232" height="230" rx="18" fill="#000000" stroke="#2A1A4A" stroke-width="2"/>
+<rect x="293.0" y="86" width="200" height="70" rx="12" fill="#111114"/>
+<text x="307.0" y="130" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">Aa</text>
+<rect x="363.0" y="114" width="102" height="10" rx="5" fill="#A252FA"/>
+<rect x="363.0" y="130" width="61" height="8" rx="4" fill="#86868B" fill-opacity=".7"/>
+<rect x="293.0" y="170" width="28.3" height="28" rx="6" fill="#000000" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="327.3" y="170" width="28.3" height="28" rx="6" fill="#111114" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="361.7" y="170" width="28.3" height="28" rx="6" fill="#F5F5F7" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="396.0" y="170" width="28.3" height="28" rx="6" fill="#86868B" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="430.3" y="170" width="28.3" height="28" rx="6" fill="#A252FA" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="464.7" y="170" width="28.3" height="28" rx="6" fill="#6E8BFF" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="293.0" y="228" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#F5F5F7">Lanzamiento de producto</text>
+<text x="293.0" y="252" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#86868B">Inter Tight + Geist</text>
+<text x="293.0" y="274" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#A252FA">lanzamiento-producto</text></g>
+<g><rect x="524.0" y="70" width="232" height="230" rx="18" fill="#0A0A0B" stroke="#2A1A4A" stroke-width="2"/>
+<rect x="540.0" y="86" width="200" height="70" rx="12" fill="#17171A"/>
+<text x="554.0" y="130" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800" fill="#F7F7F8">Aa</text>
+<rect x="610.0" y="114" width="102" height="10" rx="5" fill="#A252FA"/>
+<rect x="610.0" y="130" width="61" height="8" rx="4" fill="#8C8C96" fill-opacity=".7"/>
+<rect x="540.0" y="170" width="28.3" height="28" rx="6" fill="#0A0A0B" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="574.3" y="170" width="28.3" height="28" rx="6" fill="#17171A" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="608.7" y="170" width="28.3" height="28" rx="6" fill="#F7F7F8" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="643.0" y="170" width="28.3" height="28" rx="6" fill="#8C8C96" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="677.3" y="170" width="28.3" height="28" rx="6" fill="#A252FA" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="711.7" y="170" width="28.3" height="28" rx="6" fill="#FF4D6D" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="540.0" y="228" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#F7F7F8">Tipografía cinética</text>
+<text x="540.0" y="252" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#8C8C96">Archivo + Geist</text>
+<text x="540.0" y="274" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#A252FA">tipografia-cinetica</text></g>
+<g><rect x="771.0" y="70" width="232" height="230" rx="18" fill="#0D1017" stroke="#2A1A4A" stroke-width="2"/>
+<rect x="787.0" y="86" width="200" height="70" rx="12" fill="#171C27"/>
+<text x="801.0" y="130" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800" fill="#EEF1F6">Aa</text>
+<rect x="857.0" y="114" width="102" height="10" rx="5" fill="#5B8CFF"/>
+<rect x="857.0" y="130" width="61" height="8" rx="4" fill="#8A93A6" fill-opacity=".7"/>
+<rect x="787.0" y="170" width="28.3" height="28" rx="6" fill="#0D1017" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="821.3" y="170" width="28.3" height="28" rx="6" fill="#171C27" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="855.7" y="170" width="28.3" height="28" rx="6" fill="#EEF1F6" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="890.0" y="170" width="28.3" height="28" rx="6" fill="#8A93A6" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="924.3" y="170" width="28.3" height="28" rx="6" fill="#5B8CFF" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="958.7" y="170" width="28.3" height="28" rx="6" fill="#FF7A59" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="787.0" y="228" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#EEF1F6">Infografía de datos</text>
+<text x="787.0" y="252" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#8A93A6">Space Grotesk + Geist</text>
+<text x="787.0" y="274" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#5B8CFF">infografia-datos</text></g>
+<g><rect x="1018.0" y="70" width="232" height="230" rx="18" fill="#EFE6D8" stroke="#2A1A4A" stroke-width="2"/>
+<rect x="1034.0" y="86" width="200" height="70" rx="12" fill="#FBF6EE"/>
+<text x="1048.0" y="130" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800" fill="#221C18">Aa</text>
+<rect x="1104.0" y="114" width="102" height="10" rx="5" fill="#D9472B"/>
+<rect x="1104.0" y="130" width="61" height="8" rx="4" fill="#6E6259" fill-opacity=".7"/>
+<rect x="1034.0" y="170" width="28.3" height="28" rx="6" fill="#EFE6D8" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="1068.3" y="170" width="28.3" height="28" rx="6" fill="#FBF6EE" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="1102.7" y="170" width="28.3" height="28" rx="6" fill="#221C18" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="1137.0" y="170" width="28.3" height="28" rx="6" fill="#6E6259" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="1171.3" y="170" width="28.3" height="28" rx="6" fill="#D9472B" stroke="#FFFFFF" stroke-opacity=".12"/>
+<rect x="1205.7" y="170" width="28.3" height="28" rx="6" fill="#2F5D8C" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="1034.0" y="228" font-family="Sora, Geist, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#221C18">Papel recortado</text>
+<text x="1034.0" y="252" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#6E6259">Fraunces + Geist</text>
+<text x="1034.0" y="274" font-family="'Geist Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#D9472B">papel-recortado</text></g>
+</svg>
