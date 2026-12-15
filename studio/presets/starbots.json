@@ -1,0 +1,55 @@
+{
+  "id": "starbots",
+  "name": "Starbots",
+  "description": "La identidad de Starbots: negro tinta, violeta con resplandor y tipografía Sora grande.",
+  "whenToUse": "Piezas de Starbots o de marcas tech que quieran un look oscuro, premium y con brillo violeta.",
+  "tone": "polished",
+  "colors": {
+    "background": "#050307",
+    "surface": "#140B24",
+    "text": "#FFFFFF",
+    "muted": "#B9B3C6",
+    "accent": "#A252FA",
+    "accent2": "#DBACFA",
+    "core": "#7016EF",
+    "deep": "#4102C4"
+  },
+  "fonts": {
+    "display": "Sora",
+    "body": "Geist"
+  },
+  "fontImports": {
+    "display": {
+      "module": "Sora",
+      "weights": [
+        "400",
+        "600",
+        "800"
+      ]
+    },
+    "body": {
+      "module": "Geist",
+      "weights": [
+        "400",
+        "500",
+        "600"
+      ]
+    }
+  },
+  "radius": 28,
+  "style": "Negro tinta con resplandor violeta, tipografía Sora grande, mucho aire. Violeta en formas y brillos, nunca rellenando botones.",
+  "motion": {
+    "springs": "springs.smooth para entradas, springs.snappy para tarjetas",
+    "easing": "ease.out",
+    "transitions": [
+      "fade 14–18 f",
+      "push suave 12 f"
+    ],
+    "rhythm": "3–4 s por escena, una idea por pantalla",
+    "rules": [
+      "Sin amarillo ni verde.",
+      "El logo no se recolorea ni se redibuja.",
+      "El violeta va en formas, brillos y subrayados; el texto largo en blanco o lavanda."
+    ]
+  }
+}

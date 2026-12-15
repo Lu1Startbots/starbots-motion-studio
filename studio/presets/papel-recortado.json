@@ -1,0 +1,54 @@
+{
+  "id": "papel-recortado",
+  "name": "Papel recortado",
+  "description": "Explainer de papel: capas recortadas con sombra corta, textura cálida y movimiento a 'doses' (12 fps aparentes).",
+  "whenToUse": "Explicar un proceso o una historia con calidez artesanal; contenido educativo y vertical para redes.",
+  "tone": "editorial",
+  "colors": {
+    "background": "#EFE6D8",
+    "surface": "#FBF6EE",
+    "text": "#221C18",
+    "muted": "#6E6259",
+    "accent": "#D9472B",
+    "accent2": "#2F5D8C"
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "body": "Geist"
+  },
+  "fontImports": {
+    "display": {
+      "module": "Fraunces",
+      "weights": [
+        "400",
+        "600",
+        "800"
+      ]
+    },
+    "body": {
+      "module": "Geist",
+      "weights": [
+        "400",
+        "500",
+        "600"
+      ]
+    }
+  },
+  "radius": 6,
+  "style": "Recortes de papel con sombra dura y corta, bordes ligeramente irregulares, tipografía a dos voces (serif grande + sans de apoyo).",
+  "motion": {
+    "springs": "springs.bouncy solo en entradas de recortes",
+    "easing": "ease.out",
+    "transitions": [
+      "slide de recorte 8–10 f",
+      "corte seco"
+    ],
+    "rhythm": "Animación 'en doses': mantén cada pose 2 frames (Math.floor(frame/2)*2) y un 'boil' de ±1 px y ±0.4° cada 4 frames",
+    "rules": [
+      "Sombra: offset 6–10 px, sin desenfoque o con blur ≤ 4 px.",
+      "Nada de degradados digitales; textura plana.",
+      "En 9:16 deja libres el 14 % superior y el 20 % inferior."
+    ]
+  },
+  "source": "Síntesis propia inspirada en 0xS4N4TG/papercut-explainer (MIT). Ver THIRD_PARTY_NOTICES.md."
+}

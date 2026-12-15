@@ -1,18 +1,30 @@
 {
-  "name": "Motion Architect",
-  "tagline": "Motion graphics con Claude, en tu compu.",
+  "name": "Starbots",
+  "tagline": "Motion graphics de marca, en tu compu.",
+  "preset": "starbots",
   "colors": {
-    "background": "#0B0B0F",
-    "surface": "#16161D",
-    "text": "#F4F1EA",
-    "muted": "#8A8794",
-    "accent": "#FF5B3A",
-    "accent2": "#7CE0C3"
+    "background": "#050307",
+    "surface": "#140B24",
+    "text": "#FFFFFF",
+    "muted": "#B9B3C6",
+    "accent": "#A252FA",
+    "accent2": "#DBACFA",
+    "core": "#7016EF",
+    "deep": "#4102C4"
   },
   "fonts": {
-    "display": "Bricolage Grotesque",
+    "display": "Sora",
     "body": "Geist"
   },
   "radius": 28,
-  "style": "Editorial oscuro, acento coral, mucho aire, tipografía grande."
+  "style": "Negro tinta con resplandor violeta, tipografía Sora grande, mucho aire. Violeta en formas y brillos, nunca rellenando botones.",
+  "logo": "brand/starbots-symbol-purple-512.webp",
+  "watermark": {
+    "enabled": true,
+    "src": "brand/starbots-symbol-white-160.png",
+    "opacity": 0.6,
+    "size": 56,
+    "position": "bottom-right",
+    "margin": 40
+  }
 }

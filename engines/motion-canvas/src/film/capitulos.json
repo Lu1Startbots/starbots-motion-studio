@@ -1,0 +1,32 @@
+{
+  "nombre": "explainer",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "fondo": "#050307",
+  "capitulos": [
+    {
+      "id": "C01",
+      "titulo": "Introducción",
+      "escena": "intro",
+      "duracion": 6,
+      "cues": []
+    },
+    {
+      "id": "C02",
+      "titulo": "Cómo funciona",
+      "escena": "capitulo",
+      "duracion": 9,
+      "cues": []
+    },
+    {
+      "id": "C03",
+      "titulo": "Cierre",
+      "escena": "cierre",
+      "duracion": 5,
+      "cues": []
+    }
+  ]
+}

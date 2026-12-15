@@ -4,3 +4,14 @@ studio/out/
 *.log
 __pycache__/
 *.pyc
+
+# Edición Starbots: modelos de voz y renders nunca entran al repo
+*.onnx
+voices-*.bin
+*.part
+engines/motion-canvas/node_modules/
+engines/motion-canvas/output/
+engines/motion-canvas/.cache/
+studio/public/voice/
+engines/motion-canvas/voice/*
+!engines/motion-canvas/voice/README.md

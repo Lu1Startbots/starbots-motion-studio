@@ -1,0 +1,30 @@
+{
+  "name": "starbots-motion-canvas-template",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Plantilla Motion Canvas para explainers largos por cap\u00edtulos (edici\u00f3n Starbots de motion-architect)",
+  "type": "module",
+  "scripts": {
+    "serve": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "voz": "node scripts/voz-a-capitulos.mjs",
+    "render": "node scripts/render.mjs",
+    "muestras": "node scripts/render.mjs --muestras",
+    "verificar": "node scripts/verificar.mjs"
+  },
+  "dependencies": {
+    "@motion-canvas/2d": "3.17.2",
+    "@motion-canvas/core": "3.17.2",
+    "@motion-canvas/ffmpeg": "1.1.0",
+    "@motion-canvas/ui": "3.17.2"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@fontsource/sora": "5.3.1",
+    "@motion-canvas/vite-plugin": "3.17.2",
+    "ffprobe-static": "3.1.0",
+    "playwright": "1.56.1",
+    "typescript": "5.7.3",
+    "vite": "4.5.14"
+  }
+}

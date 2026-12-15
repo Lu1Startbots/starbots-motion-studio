@@ -1,0 +1,54 @@
+{
+  "id": "infografia-datos",
+  "name": "Infografía de datos",
+  "description": "Gráficas y cifras que se construyen frente al espectador: barras, líneas, contadores y comparaciones.",
+  "whenToUse": "Reportes, resultados, métricas de producto, explicaciones con números.",
+  "tone": "default",
+  "colors": {
+    "background": "#0D1017",
+    "surface": "#171C27",
+    "text": "#EEF1F6",
+    "muted": "#8A93A6",
+    "accent": "#5B8CFF",
+    "accent2": "#FF7A59"
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "body": "Geist"
+  },
+  "fontImports": {
+    "display": {
+      "module": "SpaceGrotesk",
+      "weights": [
+        "400",
+        "600",
+        "700"
+      ]
+    },
+    "body": {
+      "module": "Geist",
+      "weights": [
+        "400",
+        "500",
+        "600"
+      ]
+    }
+  },
+  "radius": 16,
+  "style": "Fondo sobrio, una serie destacada en acento y el resto en gris, números grandes con cifras tabulares, ejes mínimos.",
+  "motion": {
+    "springs": "springs.smooth para barras; Counter para cifras",
+    "easing": "ease.inOut en líneas que se dibujan",
+    "transitions": [
+      "fade 10–12 f",
+      "morph de una gráfica a la siguiente"
+    ],
+    "rhythm": "Una cifra por escena; deja la cifra final quieta ≥ 1 s (settle-hold)",
+    "rules": [
+      "Cifras con font-variant-numeric: tabular-nums.",
+      "Un color de énfasis por gráfica.",
+      "Escribe las cifras reales en un archivo de hechos antes de animar: nunca inventes datos."
+    ]
+  },
+  "source": "Síntesis propia inspirada en charlie947/motion-graphics-skills y dylantarre/animation-principles (MIT). Ver THIRD_PARTY_NOTICES.md."
+}

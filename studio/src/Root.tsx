@@ -3,11 +3,16 @@
 // id: er-22575577
 import { Composition, Folder } from "remotion";
 import { compositions } from "./compositions";
+import { withWatermark } from "./components/Watermark";
 import { FORMATS, FPS } from "./lib/formats";
+
+// Edición Starbots: cada composición se envuelve una vez con la marca de agua
+// (se apaga o se cambia en studio/brand.json → "watermark").
+const watermarked = compositions.map((c) => ({ ...c, component: withWatermark(c.component) }));
 
 export const RemotionRoot: React.FC = () => (
   <>
-    {compositions.map((c) => (
+    {watermarked.map((c) => (
       <Folder key={c.id} name={c.id}>
         {c.formats.map((f) => (
           <Composition

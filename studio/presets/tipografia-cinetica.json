@@ -1,0 +1,53 @@
+{
+  "id": "tipografia-cinetica",
+  "name": "Tipografía cinética",
+  "description": "El texto es el protagonista: palabras que entran al ritmo de la voz o del beat, escala extrema y cortes duros.",
+  "whenToUse": "Frases de impacto, citas, lanzamientos con voz en off, reels con música.",
+  "tone": "chaotic",
+  "colors": {
+    "background": "#0A0A0B",
+    "surface": "#17171A",
+    "text": "#F7F7F8",
+    "muted": "#8C8C96",
+    "accent": "#A252FA",
+    "accent2": "#FF4D6D"
+  },
+  "fonts": {
+    "display": "Archivo",
+    "body": "Geist"
+  },
+  "fontImports": {
+    "display": {
+      "module": "Archivo",
+      "weights": [
+        "400",
+        "600",
+        "800"
+      ]
+    },
+    "body": {
+      "module": "Geist",
+      "weights": [
+        "400",
+        "500",
+        "600"
+      ]
+    }
+  },
+  "radius": 0,
+  "style": "Alto contraste, palabras enormes de borde a borde, una o dos palabras por golpe, color de acento solo en la palabra clave.",
+  "motion": {
+    "springs": "springs.snappy; stagger de 2–3 f por palabra",
+    "easing": "ease.out (entradas) / ease.in (salidas)",
+    "transitions": [
+      "corte seco en el beat",
+      "push-through de escala 6–8 f"
+    ],
+    "rhythm": "Cambia en el beat: frames_por_beat = (60 / BPM) × fps. Lectura mínima ≈ 1.2 s por cada 8 palabras",
+    "rules": [
+      "Máximo 2 pesos tipográficos.",
+      "La palabra clave cambia de color, no de fuente.",
+      "Nada de texto que nadie alcanza a leer: respeta el tiempo de lectura."
+    ]
+  }
+}

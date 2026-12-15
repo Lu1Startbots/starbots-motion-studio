@@ -1,0 +1,53 @@
+{
+  "id": "lanzamiento-producto",
+  "name": "Lanzamiento de producto",
+  "description": "Keynote de producto: fondo profundo, el producto (o su captura) al centro, frases cortas y revelaciones limpias.",
+  "whenToUse": "Anunciar una app, una función nueva o un SaaS; trailers de 15–30 s.",
+  "tone": "app-store",
+  "colors": {
+    "background": "#000000",
+    "surface": "#111114",
+    "text": "#F5F5F7",
+    "muted": "#86868B",
+    "accent": "#A252FA",
+    "accent2": "#6E8BFF"
+  },
+  "fonts": {
+    "display": "Inter Tight",
+    "body": "Geist"
+  },
+  "fontImports": {
+    "display": {
+      "module": "InterTight",
+      "weights": [
+        "400",
+        "600",
+        "800"
+      ]
+    },
+    "body": {
+      "module": "Geist",
+      "weights": [
+        "400",
+        "500",
+        "600"
+      ]
+    }
+  },
+  "radius": 24,
+  "style": "Negro profundo, una idea por pantalla, captura del producto en un marco con sombra suave, brillos sutiles del color de acento.",
+  "motion": {
+    "springs": "springs.smooth; nada de rebote",
+    "easing": "ease.inOut para cámara (push-in lento)",
+    "transitions": [
+      "fade a negro 12–18 f",
+      "reframe sobre la captura"
+    ],
+    "rhythm": "Hook en los primeros 2 s; 3–5 s por beneficio; cierre con logo y llamado a la acción ≥ 2 s",
+    "rules": [
+      "Muestra el producto real; no inventes pantallas.",
+      "Máximo 6 palabras por frase en pantalla.",
+      "El CTA final dura lo suficiente para leerse dos veces."
+    ]
+  }
+}

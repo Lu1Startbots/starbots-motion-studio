@@ -1,7 +1,7 @@
 // Copyright (c) 2026 Enrique Rocha (@soyenriquerocha)
 // SPDX-License-Identifier: MIT
 // id: er-22575577
-import { useCurrentFrame, useVideoConfig } from "remotion";
+import { Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { brand } from "../brand/brand";
 import { ease, progress, springAt, springs } from "../lib/motion";
 import { useScale } from "../lib/useScale";
@@ -19,6 +19,9 @@ export const LogoReveal: React.FC<{ name?: string; tagline?: string; delay?: num
   const reveal = progress(frame, delay + 8, 22, ease.inOut);
   const tag = progress(frame, delay + 26, 18);
   const mark = 128 * u;
+  // Edición Starbots: si brand.json trae "logo" (ruta dentro de public/), se usa
+  // el logo real, sin recolorear. Sin "logo", queda el símbolo abstracto original.
+  const logo = (brand as { logo?: string }).logo;
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 36 * u }}>
       <div
@@ -29,6 +32,18 @@ export const LogoReveal: React.FC<{ name?: string; tagline?: string; delay?: num
           gap: 32 * u,
         }}
       >
+        {logo ? (
+          <Img
+            src={staticFile(logo)}
+            style={{
+              width: mark,
+              height: mark,
+              objectFit: "contain",
+              transform: `scale(${0.6 + 0.4 * s}) rotate(${(1 - s) * -24}deg)`,
+              opacity: s,
+            }}
+          />
+        ) : (
         <div
           style={{
             width: mark,
@@ -53,6 +68,7 @@ export const LogoReveal: React.FC<{ name?: string; tagline?: string; delay?: num
             }}
           />
         </div>
+        )}
         <div
           style={{
             fontFamily: brand.fontDisplay,

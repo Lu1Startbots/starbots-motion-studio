@@ -9,3 +9,4 @@ export * from "./Counter";
 export * from "./CardStack";
 export * from "./Caption";
 export * from "./ImagePan";
+export * from "./Watermark"; // edición Starbots
