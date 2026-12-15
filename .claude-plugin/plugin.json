@@ -1,10 +1,23 @@
 {
-  "name": "motion-architect",
-  "version": "0.2.0",
-  "description": "Motion graphics con Claude y Remotion, todo local. Le das videos, imágenes y tu marca; Claude diseña, anima y renderiza en vertical, horizontal, cuadrado o 4:5.",
-  "author": { "name": "Enrique Rocha", "url": "https://github.com/soyenriquerocha" },
-  "homepage": "https://github.com/soyenriquerocha/motion-architect",
-  "repository": "https://github.com/soyenriquerocha/motion-architect",
+  "name": "starbots-motion-studio",
+  "version": "1.0.0",
+  "description": "Motion graphics con Claude y Remotion, todo local: referencias → storyboard → animación → mp4 en 16:9, 9:16, 1:1 y 4:5. Edición Starbots con presets de estilo, marca de agua, narración local gratis (Kokoro) y motor Motion Canvas para explainers largos. Basado en motion-architect de Enrique Rocha (@soyenriquerocha), MIT.",
+  "author": {
+    "name": "Starbots (Luis Rendón)",
+    "url": "https://github.com/Lu1Startbots"
+  },
+  "homepage": "https://github.com/Lu1Startbots/starbots-motion-studio",
+  "repository": "https://github.com/Lu1Startbots/starbots-motion-studio",
   "license": "MIT",
-  "keywords": ["remotion", "motion-graphics", "video", "animation", "design"]
+  "keywords": [
+    "remotion",
+    "motion-canvas",
+    "motion-graphics",
+    "video",
+    "animation",
+    "design",
+    "tts",
+    "kokoro",
+    "starbots"
+  ]
 }

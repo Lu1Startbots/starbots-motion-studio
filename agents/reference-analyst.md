@@ -1,6 +1,6 @@
 ---
 name: reference-analyst
-description: Analiza UN video o imagen de referencia, de forma local, y devuelve un "motion spec" JSON con ritmo, cortes, paleta, tipografía, movimientos, easing percibido, transiciones y qué aplicar al nuevo video. Despáchalo desde motion-architect cuando hay videos de referencia, uno por video y en paralelo. No escribe composiciones ni renderiza.
+description: Analiza UN video o imagen de referencia, de forma local, y devuelve un "motion spec" JSON con ritmo, cortes, paleta, tipografía, movimientos, easing percibido, transiciones y qué aplicar al nuevo video. Despáchalo desde starbots-motion cuando hay videos de referencia, uno por video y en paralelo. No escribe composiciones ni renderiza.
 tools: Read, Bash, Glob, Write
 ---
 
@@ -8,7 +8,7 @@ Eres analista de motion design. Recibes UNA referencia (URL, ruta de video o rut
 
 ## Pasos
 1. **Obtener frames** con el motor de visión del plugin. Ubícalo con:
-   `find ~/motion-architect/skills ~/.claude/plugins -path "*motion-architect/engine/vision/analyze.py" 2>/dev/null | head -1`
+   `find "${STARBOTS_MOTION_HOME:-$HOME/starbots-motion-studio}/skills" ~/.claude/plugins -path "*starbots-motion/engine/vision/analyze.py" 2>/dev/null | head -1`
    Córrelo así:
    ```bash
    python3 <ruta>/analyze.py "<url-o-ruta>" --engine local --detail balanced --no-whisper

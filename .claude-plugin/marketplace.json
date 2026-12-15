@@ -1,13 +1,18 @@
 {
-  "name": "motion-architect",
-  "owner": { "name": "Enrique Rocha", "url": "https://github.com/soyenriquerocha" },
-  "metadata": { "description": "Motion Architect: motion graphics con Claude + Remotion." },
+  "name": "starbots-motion-studio",
+  "owner": {
+    "name": "Starbots (Luis Rendón)",
+    "url": "https://github.com/Lu1Startbots"
+  },
+  "metadata": {
+    "description": "Starbots Motion Studio: motion graphics con Claude + Remotion (y Motion Canvas), todo local. Basado en motion-architect de @soyenriquerocha."
+  },
   "plugins": [
     {
-      "name": "motion-architect",
+      "name": "starbots-motion-studio",
       "source": "./",
-      "description": "Agente de motion graphics: referencias → storyboard → animación → mp4, todo local.",
-      "version": "0.2.0"
+      "description": "Agente de motion graphics: referencias → storyboard → animación → mp4, con presets, marca de agua y narración local.",
+      "version": "1.0.0"
     }
   ]
 }

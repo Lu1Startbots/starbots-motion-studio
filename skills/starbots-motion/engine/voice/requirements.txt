@@ -1,0 +1,7 @@
+# Narración local con Kokoro-82M (solo CPU). Instala con:
+#   python -m pip install -r requirements.txt
+# Versiones probadas juntas en la plantilla de origen; súbelas con cuidado.
+kokoro-onnx==0.6.1
+onnxruntime==1.31.1
+soundfile==0.14.0
+numpy==2.5.4

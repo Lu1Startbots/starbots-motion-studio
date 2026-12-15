@@ -1,13 +1,15 @@
 # Third-party notices
 
-Motion Architect incluye componentes open source. Esta lista existe para cumplir con sus licencias.
+Motion Architect (la base de Starbots Motion Studio) incluye componentes open source. Esta lista existe para cumplir con sus licencias.
+
+> Edición Starbots: todo lo que se agregó en esta edición (guías de oficio, presets, narración local, motor Motion Canvas, logos) está en [`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md), con la licencia completa de cada fuente en [`licenses/`](licenses/).
 
 | Componente | Ruta en este repo | Licencia |
 |---|---|---|
-| Vision engine (basado en claude-video, © 2026 Bradley Bonanno) | `skills/motion-architect/engine/vision/` | MIT |
-| Design engine y datos (basado en ui-ux-pro-max-skill, © 2024 Next Level Builder) | `skills/motion-architect/engine/design/` | MIT |
-| Referencias de criterio de animación (de emilkowalski/skills, © 2026 Emil Kowalski) | `skills/motion-architect/references/craft/` | MIT |
-| Estructura de storyboard y tonos (inspirados en latent-spaces/brag, © 2026 Shunit Haviv Hakimi) | `skills/motion-architect/references/` | MIT |
+| Vision engine (basado en claude-video, © 2026 Bradley Bonanno) | `skills/starbots-motion/engine/vision/` | MIT |
+| Design engine y datos (basado en ui-ux-pro-max-skill, © 2024 Next Level Builder) | `skills/starbots-motion/engine/design/` | MIT |
+| Referencias de criterio de animación (de emilkowalski/skills, © 2026 Emil Kowalski) | `skills/starbots-motion/references/craft/` | MIT |
+| Estructura de storyboard y tonos (inspirados en latent-spaces/brag, © 2026 Shunit Haviv Hakimi) | `skills/starbots-motion/references/` | MIT |
 | Efectos de sonido (Kenney, kenney.nl) | `studio/public/sfx/{casino,impact,interface,ui}` | CC0 |
 | Keyboard Soundpack #1 (unicae_games, opengameart.org) | `studio/public/sfx/keyboard` | CC0 |
 | Remotion | dependencia npm | [Remotion License](https://www.remotion.dev/license) |

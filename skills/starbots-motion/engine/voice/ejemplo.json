@@ -1,0 +1,36 @@
+{
+  "voice": "ef_dora",
+  "lang": "es",
+  "speed": 0.95,
+  "fps": 30,
+  "lead": 0.5,
+  "gap": 0.24,
+  "tail": 0.6,
+  "pronunciation": {
+    "Starbots": "Stárbots",
+    "Remotion": "Rimóshon"
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Tus ideas merecen moverse."
+    },
+    {
+      "id": "reveal",
+      "text": "Starbots Motion Studio convierte una referencia en un motion graphic, en tu propia compu.",
+      "pauseAfter": 0.4
+    },
+    {
+      "id": "highlights",
+      "text": "Tú das el video o la imagen. Claude propone el storyboard, tú lo apruebas, y Remotion lo renderiza."
+    },
+    {
+      "id": "stat",
+      "text": "Cuatro formatos desde el mismo diseño."
+    },
+    {
+      "id": "outro",
+      "text": "Un comando. Todo local."
+    }
+  ]
+}
