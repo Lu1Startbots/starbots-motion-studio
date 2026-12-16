@@ -2,6 +2,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Las versiones de la edición Starbots llevan el sufijo `-starbots`.
 
+## Sin publicar — 2026-12-16
+
+### Cambiado
+- El README principal ahora está en inglés (`README.md`); el español pasa a `README.es.md`. El bloque `marca-agua` del autor original se copia tal cual al final del README en inglés y sigue intacto en el español.
+- Hero y panel de presets en inglés y animados: `assets/hero-*-en.svg` (las palabras Move, Animate y Render se turnan) y `assets/presets-en.svg` (un anillo recorre los cinco presets y el comando muestra su id), cada uno con su versión `-static` para quien prefiere menos movimiento.
+- Composición `DemoEn` (`studio/src/compositions/DemoEn.tsx`): la demo de referencia en inglés, con la misma estructura que `Demo`. Su render en `docs/demo-en.gif` es el que muestra el README en inglés; `docs/demo.gif` sigue en el README en español.
+
 ## 1.0.0-starbots — 2026-12-15
 
 Primera versión de **Starbots Motion Studio**, la edición Starbots de [motion-architect](https://github.com/soyenriquerocha/motion-architect) `0.2.0` (pin `7ccfd680cba21fccb9d301f12cef32636508d94d`) de Enrique Rocha (@soyenriquerocha), MIT.

@@ -60,6 +60,8 @@ La plantilla (escenas, `scripts/render.mjs`, `scripts/frame-cache.mjs`, `scripts
 
 Las fuentes de `studio/presets/*.json` (Sora, Geist, Fraunces, Archivo, Space Grotesk, Inter Tight) se cargan en tiempo de render con `@remotion/google-fonts`, que viene con Remotion. Todas tienen licencia SIL Open Font License 1.1 en Google Fonts. No se incluyen archivos de fuente en el repo.
 
+El panel animado `assets/presets-en.svg` (y su versión `-static`) lleva el texto convertido a contornos de Inter (Rasmus Andersson) y JetBrains Mono (JetBrains), las dos SIL OFL 1.1; no incluye archivos de fuente. Los `assets/hero-*-en.svg` son la versión en inglés de los hero de esta edición. `studio/src/compositions/DemoEn.tsx` y `docs/demo-en.gif` son de esta edición (Copyright (c) 2026 Starbots, MIT) y reusan la estructura de la demo original `Demo.tsx` de Enrique Rocha.
+
 ## 7. Marca Starbots
 
 Los logos de `assets/brand/`, `studio/public/brand/` y `engines/motion-canvas/src/assets/` son de **Starbots**. Se incluyen para la marca de agua por defecto y para dar crédito. El código del repo es MIT, pero el logo identifica a Starbots: no lo uses como si fuera tu marca. Para usar tu propio logo en la marca de agua, cambia `studio/brand.json` → `watermark.src` (ver el README, sección «Marca de agua»).
