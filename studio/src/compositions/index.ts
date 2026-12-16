@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: MIT
 // id: er-22575577
 import { Demo, DEMO_DURATION } from "./Demo";
+import { DemoEn, DEMO_EN_DURATION } from "./DemoEn";
 
 // Registro de composiciones. Cada entrada se publica en los formatos que indiques
 // con el id "<id>-<formato>" (p. ej. "Demo-vertical").
@@ -11,6 +12,12 @@ export const compositions = [
     id: "Demo",
     component: Demo,
     durationInFrames: DEMO_DURATION,
+    formats: ["landscape", "vertical", "square", "portrait"],
+  },
+  {
+    id: "DemoEn",
+    component: DemoEn,
+    durationInFrames: DEMO_EN_DURATION,
     formats: ["landscape", "vertical", "square", "portrait"],
   },
 ] as const satisfies ReadonlyArray<{
